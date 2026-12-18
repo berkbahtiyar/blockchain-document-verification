@@ -1,0 +1,21 @@
+{
+  "@context": {
+    "prov": "http://www.w3.org/ns/prov#",
+    "@vocab": "urn:proofdesk:"
+  },
+  "@type": "prov:Entity",
+  "sha256": "0x88966450e2cbb842e0a3fde7e780371689af7806073f1c943e3129cdcbfa74a2",
+  "issuerAddress": "0x8Cef10BabC631c785a7C864E49EfE7D3785C2F4b",
+  "contractAddress": "0xffB5aec4CEC91A5fc040A13312b0Ce1bA2933Aa6",
+  "chainId": 11155111,
+  "transactionHash": "0xb1aebadbd0a53c3f066d88353d897f0e72a9bb1540b1bab4ad47cebf4b54223b",
+  "timestamp": "2026-12-18T18:43:00.000Z",
+  "prov:wasGeneratedBy": {
+    "@type": "prov:Activity",
+    "@id": "https://sepolia.etherscan.io/tx/0xb1aebadbd0a53c3f066d88353d897f0e72a9bb1540b1bab4ad47cebf4b54223b",
+    "prov:wasAssociatedWith": {
+      "@type": "prov:Agent",
+      "@id": "urn:eth:0x8Cef10BabC631c785a7C864E49EfE7D3785C2F4b"
+    }
+  }
+}
