@@ -74,12 +74,26 @@ blockchain and verify document integrity.
 - Actual Result: Etherscan displays a successful transaction.
 - Status: PASS
 
+### TC-07: Unauthorized Wallet Registration
+
+- Action: Connect a second MetaMask account and attempt to register a PDF document.
+- Expected Result: The application prevents unauthorized accounts from registering documents.
+- Actual Result: The application displayed "Only the issuer wallet can register." and prevented the registration.
+- Status: PASS
+
+### TC-08: JSON-LD Receipt Generation
+
+- Action: Register a PDF document and click the Download JSON-LD receipt button.
+- Expected Result: A JSON-LD receipt containing document and blockchain registration information is downloaded.
+- Actual Result: The receipt was successfully downloaded and contained the document hash, issuer address and transaction information.
+- Status: PASS
+
 ## 6. Test Summary
 
 | Metric | Result |
 |--------|--------|
-| Total Tests | 6 |
-| Passed | 6 |
+| Total Tests | 8 |
+| Passed | 8 |
 | Failed | 0 |
 | Success Rate | 100% |
 
@@ -91,6 +105,8 @@ blockchain and verify document integrity.
 - [Verification](https://github.com/berkbahtiyar/blockchain-document-verification/blob/main/test-evidence/04-document-verification.png)
 - [Modified Document](https://github.com/berkbahtiyar/blockchain-document-verification/blob/main/test-evidence/05-modified-document.png)
 - [Etherscan](https://github.com/berkbahtiyar/blockchain-document-verification/blob/main/test-evidence/06-etherscan.png)
+- [Unauthorized Wallet Registration](https://github.com/berkbahtiyar/blockchain-document-verification/blob/main/test-evidence/07-unauthorized-wallet.png)
+- [JSON-LD Receipt Generation](https://github.com/berkbahtiyar/blockchain-document-verification/blob/main/test-evidence/original1_jsonld-receipt.jsonld)
 
 ## 8. Conclusion
 
