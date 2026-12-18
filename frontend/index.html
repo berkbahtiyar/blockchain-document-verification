@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proofdesk | PDF verification</title>
+<link rel="stylesheet" href="style.css">
+<header><nav><strong><i>✓</i> Proofdesk</strong><button id="connect">Connect wallet</button></nav></header>
+<main>
+<small>DOCUMENT VERIFICATION</small>
+<h1>Check a PDF against the registry.</h1>
+<p>Only the SHA-256 fingerprint is used for the lookup.</p>
+<section><strong>Sepolia contract</strong> · <a id="explorer" target="_blank" rel="noopener" style="overflow-wrap:anywhere"></a>
+<div id="wallet"></div></section>
+<article>
+<div><label id="drop" for="file"><svg width="54" height="60" viewBox="0 0 54 60" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 4h24l12 12v39H9zM33 4v13h12M27 45V24m-9 9 9-9 9 9"/></svg><b id="name">Drop a PDF here</b><p>PDF only · Up to 10 MB</p><u>Choose file</u></label><input id="file" type="file" accept=".pdf,application/pdf">
+<div class="digest">SHA-256 <code id="hash">Select a document to calculate its fingerprint.</code></div></div>
+<div class="actions"><small>REGISTRY RESULT</small><h2 id="status" aria-live="polite">Awaiting document</h2>
+<p id="info">Verify a file or register it with the issuer wallet.</p>
+<a id="tx" hidden target="_blank" rel="noopener">View transaction ↗</a>
+<button id="verify">Verify document</button><button id="register">Register document</button>
+<button id="receipt" hidden>Download JSON-LD receipt ↓</button>
+</div></article>
+<footer>SEN0401 · Berk Bahtiyar <span>Ethereum Sepolia / 11155111</span></footer>
+</main>
+<script src="vendor/ethers.umd.min.js"></script><script src="contract.js"></script><script src="app.js"></script>
+</html>
